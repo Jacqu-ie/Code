@@ -48,3 +48,7 @@
     --color-pink-background
   ); /* Colore le texte avec le rose clair du thème. */
 }
+
+.reservation-container {
+  background-image: url("../../img/pattern-background.svg");
+}

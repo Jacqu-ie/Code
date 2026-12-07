@@ -40,6 +40,6 @@
   flex-direction: column;
   gap: 2rem;
   border-radius: 2rem;
+  background-color: var(--color-background);
   border: 34px solid var(--color-blue-background);
-  background: var(--color-background);
 }
